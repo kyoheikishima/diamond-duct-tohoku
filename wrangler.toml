@@ -1,0 +1,8 @@
+name = "diamond-duct-tohoku"
+compatibility_date = "2024-11-01"
+
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "575ab5780374409796f3dac8eebc084f"
